@@ -1,0 +1,19 @@
+{
+  "version": "1.1.0",
+  "notes": "Fixed the save dialog bug and added auto-updater.",
+  "pub_date": "2024-12-31T12:00:00Z",
+  "platforms": {
+    "linux-x86_64": {
+      "signature": "THE_CONTENTS_OF_YOUR_APPIMAGE_SIG_FILE",
+      "url": "https://github.com/YOUR_USERNAME/caiz-links/releases/download/v1.1.0/CaizLink_1.1.0_amd64.AppImage"
+    },
+    "windows-x86_64": {
+      "signature": "THE_CONTENTS_OF_YOUR_EXE_SIG_FILE",
+      "url": "https://github.com/YOUR_USERNAME/caiz-links/releases/download/v1.1.0/CaizLink_1.1.0_x64-setup.exe"
+    },
+    "darwin-x86_64": {
+      "signature": "THE_CONTENTS_OF_YOUR_DMG_SIG_FILE",
+      "url": "https://github.com/YOUR_USERNAME/caiz-links/releases/download/v1.1.0/CaizLink_1.1.0_x64.dmg"
+    }
+  }
+}
